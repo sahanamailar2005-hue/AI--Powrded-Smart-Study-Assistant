@@ -1,0 +1,266 @@
+/* =========================================================
+   AI SMART STUDY ASSISTANT - PREMIUM AI THEME
+   ========================================================= */
+
+/* Main application background */
+.stApp {
+    background:
+        radial-gradient(circle at 10% 10%, rgba(59, 130, 246, 0.18), transparent 30%),
+        radial-gradient(circle at 90% 20%, rgba(139, 92, 246, 0.18), transparent 30%),
+        radial-gradient(circle at 50% 90%, rgba(14, 165, 233, 0.12), transparent 35%),
+        #070b17;
+    color: #f8fafc;
+}
+
+/* Main content */
+.main .block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.main-title {
+    text-align: center;
+    font-size: 46px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #ffffff;
+    margin-bottom: 5px;
+    text-shadow: 0 0 25px rgba(96, 165, 250, 0.45);
+}
+
+.subtitle {
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+section[data-testid="stSidebar"] {
+    background:
+        linear-gradient(
+            180deg,
+            #0b1020 0%,
+            #111827 55%,
+            #0f172a 100%
+        );
+    border-right: 1px solid rgba(96, 165, 250, 0.25);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e2e8f0;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: #60a5fa;
+}
+
+/* =========================================================
+   HEADINGS
+   ========================================================= */
+
+h1, h2, h3 {
+    color: #f8fafc !important;
+}
+
+p, label, span {
+    color: #cbd5e1;
+}
+
+/* =========================================================
+   FEATURE CARDS
+   ========================================================= */
+
+.feature-card {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(30, 41, 59, 0.95),
+            rgba(15, 23, 42, 0.95)
+        );
+
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    border-radius: 18px;
+
+    padding: 22px;
+    margin: 10px 0;
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+
+    border-color: rgba(96, 165, 250, 0.65);
+
+    box-shadow:
+        0 15px 40px rgba(37, 99, 235, 0.20);
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.stButton > button {
+    width: 100%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+    color: white !important;
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 12px 20px;
+
+    font-weight: 700;
+    font-size: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(37, 99, 235, 0.30);
+
+    transition: all 0.25s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 28px rgba(124, 58, 237, 0.45);
+
+    border: none;
+}
+
+/* =========================================================
+   FILE UPLOADER
+   ========================================================= */
+
+[data-testid="stFileUploader"] {
+    background:
+        rgba(15, 23, 42, 0.85);
+
+    border: 2px dashed rgba(96, 165, 250, 0.55);
+
+    border-radius: 18px;
+
+    padding: 15px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+[data-testid="stFileUploader"] section {
+    background: transparent;
+}
+
+/* =========================================================
+   TEXT INPUT
+   ========================================================= */
+
+.stTextInput input {
+    background: #111827 !important;
+    color: #ffffff !important;
+
+    border: 1px solid rgba(96, 165, 250, 0.35);
+
+    border-radius: 12px;
+
+    padding: 12px;
+}
+
+.stTextInput input:focus {
+    border-color: #60a5fa !important;
+
+    box-shadow:
+        0 0 12px rgba(96, 165, 250, 0.25);
+}
+
+/* =========================================================
+   TEXT AREA
+   ========================================================= */
+
+textarea {
+    background: #0f172a !important;
+    color: #e2e8f0 !important;
+
+    border: 1px solid rgba(96, 165, 250, 0.25) !important;
+
+    border-radius: 12px !important;
+}
+
+/* =========================================================
+   ALERTS
+   ========================================================= */
+
+div[data-testid="stAlert"] {
+    background: rgba(30, 41, 59, 0.85);
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(96, 165, 250, 0.25);
+}
+
+/* =========================================================
+   EXPANDERS
+   ========================================================= */
+
+.streamlit-expanderHeader {
+    background: #111827 !important;
+    color: #f8fafc !important;
+
+    border-radius: 12px;
+}
+
+/* =========================================================
+   DIVIDERS
+   ========================================================= */
+
+hr {
+    border-color: rgba(148, 163, 184, 0.15);
+}
+
+/* =========================================================
+   SUCCESS MESSAGE
+   ========================================================= */
+
+div[data-testid="stNotification"] {
+    border-radius: 12px;
+}
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #070b17;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #60a5fa;
+}
